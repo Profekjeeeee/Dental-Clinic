@@ -42,10 +42,20 @@
 
 ---
 
+## Работа с Codex
+
+Откройте корень проекта в Codex и опишите задачу главному агенту. Он ведёт работу по [AGENTS.md](AGENTS.md) и самостоятельно привлекает специалистов при необходимости. Проектные профили, ограничения и проверка запуска описаны в [руководстве по Codex](docs/CODEX_AGENTS.md).
+
+---
+
 ## Структура проекта
 
 ```text
 .
+├── AGENTS.md                 # Правила работы Codex в репозитории
+├── .codex/
+│   ├── config.toml           # Проектные лимиты делегирования
+│   └── agents/               # Восемь профилей специалистов
 ├── app/                      # Next.js App Router: маршруты, layouts, стили и API (/app/api/*)
 │   ├── api/                  # REST & webhook endpoints (auth, appointments, telegram, crm, cron, payments...)
 │   ├── (patient routes)/     # Страницы пациента: appointments, bills, booking, cabinet, formula, tooth...

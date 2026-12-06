@@ -1,0 +1,8 @@
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+max_depth = 1
+
+[features]
+# max_depth применяется движком V1.
+multi_agent_v2 = false
